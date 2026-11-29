@@ -121,7 +121,7 @@
   <p class="kicker">Баюшки: радионяня</p>
   <h1>Политика конфиденциальности</h1>
   <p class="meta">
-    Версия 1.0 · действует с 29 ноября 2026 года · приложение <code>ru.saxan.babycom.app</code> для Android
+    Версия 1.1 · действует с 29 ноября 2026 года · приложение <code>ru.saxan.babycom.app</code> для Android
   </p>
   <p class="lang"><a href="#en">English version is below ↓</a></p>
 
@@ -162,7 +162,7 @@
   роль выбирается при первом запуске и меняется в настройках.
 </p>
 <p>
-  1.3. Разработчик Приложения — Александр Костенко (далее — «Разработчик», «мы»).
+  1.3. Разработчик Приложения — Костенко А.В. (далее — «Разработчик», «мы»).
   Контакт для любых вопросов, включая вопросы о данных:
   <a href="mailto:avk076@gmail.com">avk076@gmail.com</a>.
 </p>
@@ -250,9 +250,9 @@
       <td>Приватная память Приложения</td>
     </tr>
     <tr>
-      <td>Технический журнал работы</td>
-      <td>Диагностика на самом устройстве, если что-то не работает</td>
-      <td>Локально; автоматически никуда не отправляется</td>
+      <td>Диагностические сообщения</td>
+      <td>Помогают понять, что случилось, при отладке на самом устройстве</td>
+      <td>Только системный журнал Android; в файлы Приложения не пишутся и никуда не отправляются</td>
     </tr>
   </tbody>
 </table>
@@ -369,7 +369,8 @@
   <li>технические сведения об устройстве и приложении: модель, версия Android, язык,
     разрешение экрана, версия рекламного модуля и Приложения;</li>
   <li>IP-адрес, с которого запрашивается объявление;</li>
-  <li>события показа и взаимодействия с объявлением.</li>
+  <li>события показа и взаимодействия с объявлением, а также технические события
+    запуска Приложения, которые рекламный модуль использует для отчётности.</li>
 </ul>
 <p>
   8.3. Что мы сознательно отключили в рекламном модуле: передачу географического
@@ -454,9 +455,10 @@
 </p>
 <p>
   11.4. <strong>Сторонние компоненты.</strong> Единственный сторонний компонент —
-  рекламный модуль Яндекса (раздел <a href="#s8">8</a>), включая его собственные
-  средства учёта показов рекламы. Других SDK — аналитики, сбора сбоев, социальных
-  сетей — в Приложении нет. Мы не собираем статистику использования Приложения.
+  рекламный модуль Яндекса (Yandex Mobile Ads, раздел <a href="#s8">8</a>). В его
+  состав входят собственные средства отчётности о показах и компонент аналитики
+  AppMetrica: они служат только учёту рекламы и не анализируют ваше поведение в
+  Приложении. Своей аналитики, сбора сбоев и SDK социальных сетей в Приложении нет.
 </p>
 
 <h2 id="s12">12. Дети</h2>
@@ -513,7 +515,7 @@
 
 <h2 id="s15">15. Контакты</h2>
 <p>
-  Разработчик: Александр Костенко<br>
+  Разработчик: Костенко А.В.<br>
   E-mail: <a href="mailto:avk076@gmail.com">avk076@gmail.com</a><br>
   Приложение: «Баюшки: радионяня», <code>ru.saxan.babycom.app</code>
 </p>
@@ -523,7 +525,7 @@
 <section id="en" lang="en">
 <h1 style="font-size:28px">Privacy Policy</h1>
 <p class="meta">
-  Version 1.0 · effective 29 November 2026 · app <code>ru.saxan.babycom.app</code> for Android
+  Version 1.1 · effective 29 November 2026 · app <code>ru.saxan.babycom.app</code> for Android
 </p>
 
 <h2>1. About this policy</h2>
@@ -538,7 +540,7 @@
   settings.
 </p>
 <p>
-  1.3. The developer is Aleksandr Kostenko (the “Developer”, “we”). Contact for any
+  1.3. The developer is A. V. Kostenko (the “Developer”, “we”). Contact for any
   questions, including data questions:
   <a href="mailto:avk076@gmail.com">avk076@gmail.com</a>.
 </p>
@@ -622,9 +624,9 @@
       <td>App private storage</td>
     </tr>
     <tr>
-      <td>Technical log</td>
-      <td>On-device diagnostics when something goes wrong</td>
-      <td>Locally; never sent automatically</td>
+      <td>Diagnostic messages</td>
+      <td>Helping to understand what happened when debugging on the device itself</td>
+      <td>Android system log only; never written to App files and never sent anywhere</td>
     </tr>
   </tbody>
 </table>
@@ -735,7 +737,8 @@
   <li>technical details about the device and the app: model, Android version, language,
     screen resolution, ad module and app versions;</li>
   <li>the IP address from which the ad is requested;</li>
-  <li>impression and interaction events.</li>
+  <li>impression and interaction events, plus technical app-launch events the ad module
+    uses for reporting.</li>
 </ul>
 <p>
   8.3. We deliberately disabled location tracking in the ad module. The App does not send
@@ -814,9 +817,10 @@
 </p>
 <p>
   11.4. <strong>Third-party components.</strong> The only third-party component is the
-  Yandex ad module (section 8), including its own ad-reporting facilities. There are no
-  other SDKs — no analytics, no crash reporting, no social networks. We do not collect
-  usage statistics about the App.
+  Yandex ad module (Yandex Mobile Ads, section 8). Its bundled ad-reporting facilities and
+  the AppMetrica analytics component serve ad accounting only and do not analyse your
+  behaviour in the App. There is no analytics of our own, no crash reporting and no
+  social SDKs.
 </p>
 
 <h2>12. Children</h2>
@@ -872,7 +876,7 @@
 
 <h2>15. Contact</h2>
 <p>
-  Developer: Aleksandr Kostenko<br>
+  Developer: A. V. Kostenko<br>
   E-mail: <a href="mailto:avk076@gmail.com">avk076@gmail.com</a><br>
   App: “Bayushki: Baby Monitor”, <code>ru.saxan.babycom.app</code>
 </p>
@@ -881,7 +885,7 @@
 </main>
 
 <footer>
-  «Баюшки: радионяня» · Политика конфиденциальности, версия 1.0 от 29.11.2026 ·
+  «Баюшки: радионяня» · Политика конфиденциальности, версия 1.1 от 29.11.2026 ·
   <a href="mailto:avk076@gmail.com">avk076@gmail.com</a><br>
   Версия для печати: этот же адрес. Английская версия — раздел
   <a href="#en">Privacy Policy</a>.
