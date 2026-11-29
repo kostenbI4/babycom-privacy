@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Политика конфиденциальности — Баюшки: радионяня</title>
+<meta name="description" content="Политика конфиденциальности приложения «Баюшки: радионяня» (ru.saxan.babycom.app): какие данные обрабатываются, зачем нужны разрешения и что получает рекламный модуль.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1b1f24;
+    --muted: #5b6673;
+    --line: #e2e7ee;
+    --card: #f5f8fb;
+    --accent: #1f6b8c;
+    --accent-soft: #e8f2f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14181d;
+      --fg: #e6eaef;
+      --muted: #9aa7b4;
+      --line: #2a323b;
+      --card: #1b2128;
+      --accent: #79c4e0;
+      --accent-soft: #1d2b33;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0 auto;
+    padding: 40px 22px 80px;
+    max-width: 860px;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.66 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 22px; }
+  .kicker {
+    margin: 0 0 6px;
+    font-size: 13px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  h1 { margin: 0 0 10px; font-size: 30px; line-height: 1.22; }
+  .meta { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .lang { margin: 12px 0 0; font-size: 14.5px; }
+  h2 {
+    margin: 42px 0 12px;
+    font-size: 21px;
+    line-height: 1.3;
+    scroll-margin-top: 16px;
+  }
+  h3 { margin: 24px 0 8px; font-size: 17px; line-height: 1.35; }
+  p { margin: 0 0 12px; }
+  ul, ol { margin: 0 0 14px; padding-left: 22px; }
+  li { margin: 0 0 7px; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code {
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: var(--card);
+    font-size: 90%;
+    word-break: break-word;
+  }
+  .toc {
+    margin: 24px 0 0;
+    padding: 16px 20px;
+    background: var(--card);
+    border-radius: 14px;
+    font-size: 14.5px;
+  }
+  .toc p { margin: 0 0 8px; font-weight: 600; }
+  .toc ul { margin: 0; padding-left: 18px; columns: 2; column-gap: 24px; }
+  .toc li { margin: 0 0 4px; break-inside: avoid; }
+  @media (max-width: 620px) { .toc ul { columns: 1; } }
+  .note {
+    margin: 16px 0;
+    padding: 14px 18px;
+    border-left: 3px solid var(--accent);
+    background: var(--accent-soft);
+    border-radius: 0 12px 12px 0;
+    font-size: 15px;
+  }
+  .note p:last-child { margin-bottom: 0; }
+  table {
+    width: 100%;
+    margin: 8px 0 18px;
+    border-collapse: collapse;
+    font-size: 14.5px;
+  }
+  th, td {
+    padding: 9px 11px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--line);
+  }
+  th { background: var(--card); font-weight: 600; }
+  td:first-child { width: 30%; }
+  .table-wrap { overflow-x: auto; }
+  hr.sep { margin: 56px 0 8px; border: 0; border-top: 2px solid var(--line); }
+  footer {
+    margin-top: 48px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+  @media print {
+    body { max-width: none; padding: 0; font-size: 11pt; }
+    .toc, .lang { display: none; }
+    h2 { page-break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <p class="kicker">Баюшки: радионяня</p>
+  <h1>Политика конфиденциальности</h1>
+  <p class="meta">
+    Версия 1.0 · действует с 29 ноября 2026 года · приложение <code>ru.saxan.babycom.app</code> для Android
+  </p>
+  <p class="lang"><a href="#en">English version is below ↓</a></p>
+
+  <nav class="toc">
+    <p>Содержание</p>
+    <ul>
+      <li><a href="#s1">1. Общие сведения</a></li>
+      <li><a href="#s2">2. Коротко о главном</a></li>
+      <li><a href="#s3">3. Какие данные не собираются</a></li>
+      <li><a href="#s4">4. Данные на вашем устройстве</a></li>
+      <li><a href="#s5">5. Звук с микрофона</a></li>
+      <li><a href="#s6">6. Камера и QR-код</a></li>
+      <li><a href="#s7">7. Разрешения и зачем они нужны</a></li>
+      <li><a href="#s8">8. Реклама</a></li>
+      <li><a href="#s9">9. Кому передаются данные</a></li>
+      <li><a href="#s10">10. Хранение и удаление</a></li>
+      <li><a href="#s11">11. Безопасность</a></li>
+      <li><a href="#s12">12. Дети</a></li>
+      <li><a href="#s13">13. Ваши права</a></li>
+      <li><a href="#s14">14. Изменения политики</a></li>
+      <li><a href="#s15">15. Контакты</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<h2 id="s1">1. Общие сведения</h2>
+<p>
+  1.1. Эта Политика описывает, какие данные обрабатываются в мобильном приложении
+  «Баюшки: радионяня» (далее — Приложение), для чего они нужны, где хранятся и кому
+  передаются.
+</p>
+<p>
+  1.2. Приложение превращает два телефона на Android в радионяню. Одно устройство
+  остаётся рядом с ребёнком — в Приложении оно называется «ребёнок», второе находится
+  у взрослого — «родитель». Оба устройства работают на одном и том же Приложении;
+  роль выбирается при первом запуске и меняется в настройках.
+</p>
+<p>
+  1.3. Разработчик Приложения — Александр Костенко (далее — «Разработчик», «мы»).
+  Контакт для любых вопросов, включая вопросы о данных:
+  <a href="mailto:avk076@gmail.com">avk076@gmail.com</a>.
+</p>
+<p>
+  1.4. Политика составлена в соответствии с требованиями Google Play к раскрытию
+  обработки данных (User Data policy, Data safety) и с Федеральным законом
+  № 152-ФЗ «О персональных данных».
+</p>
+
+<h2 id="s2">2. Коротко о главном</h2>
+<ul>
+  <li><strong>Аккаунта нет.</strong> Мы не просим имя, телефон, e-mail, не создаём профиль
+    и не требуем входа.</li>
+  <li><strong>Своих серверов у нас нет.</strong> Приложение не отправляет нам ни звук,
+    ни настройки, ни сведения об использовании.</li>
+  <li><strong>Звук идёт напрямую между вашими телефонами</strong> — по локальной сети,
+    Wi-Fi Direct или Bluetooth. Он не записывается и не хранится.</li>
+  <li><strong>Камера</strong> используется только для считывания QR-кода при сопряжении
+    телефонов.</li>
+  <li><strong>Единственные обращения в интернет</strong> — запросы рекламного модуля
+    на устройстве родителя (раздел <a href="#s8">8</a>). На устройстве ребёнка рекламы
+    нет вообще.</li>
+</ul>
+
+<h2 id="s3">3. Какие данные мы не собираем</h2>
+<p>Мы не запрашиваем и не собираем:</p>
+<ul>
+  <li>фамилию, имя, отчество, номер телефона, e-mail, почтовый адрес;</li>
+  <li>контакты, SMS, журнал звонков, календарь;</li>
+  <li>фотографии и видео из галереи, файлы устройства (кроме одного файла, который
+    вы сами выбираете как колыбельную);</li>
+  <li>географическое местоположение (координаты, историю перемещений);</li>
+  <li>список установленных приложений, историю браузера, содержимое буфера обмена;</li>
+  <li>IMEI, серийный номер устройства, MAC-адрес вашего телефона;</li>
+  <li>содержание разговоров, записанный звук.</li>
+</ul>
+<p>
+  Мы не продаём данные, не передаём их в аренду и не делимся ими с рекламными
+  брокерами или брокерами данных.
+</p>
+
+<h2 id="s4">4. Данные, которые обрабатываются на вашем устройстве</h2>
+<p>
+  Всё, что нужно для работы радионяни, хранится только в приватной памяти Приложения
+  на ваших телефонах. Эти данные не уходят Разработчику — у нас нет к ним доступа.
+</p>
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr>
+      <th>Данные</th>
+      <th>Зачем</th>
+      <th>Куда попадают</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Код (ключ) сопряжения</td>
+      <td>Проверка «своё / чужое» устройство при подключении</td>
+      <td>Приватное хранилище Приложения</td>
+    </tr>
+    <tr>
+      <td>Случайный идентификатор устройства, созданный Приложением</td>
+      <td>Отличить ваш телефон от телефона партнёра</td>
+      <td>Приватное хранилище Приложения</td>
+    </tr>
+    <tr>
+      <td>Модель телефона и Bluetooth-имя</td>
+      <td>Показать партнёру, какое устройство подключается; помочь выбрать его в списке</td>
+      <td>Приватное хранилище Приложения; передаётся второму сопряжённому телефону</td>
+    </tr>
+    <tr>
+      <td>Сетевой адрес партнёра: IP и порт или Bluetooth-адрес</td>
+      <td>Автоматическое переподключение без повторного ввода кода</td>
+      <td>Приватное хранилище Приложения</td>
+    </tr>
+    <tr>
+      <td>Настройки: роль, тема, громкость, поведение связи</td>
+      <td>Приложение выглядит и работает так, как вы его настроили</td>
+      <td>Приватное хранилище Приложения</td>
+    </tr>
+    <tr>
+      <td>Библиотека колыбельных, включая добавленные вами файлы</td>
+      <td>Воспроизведение мелодий на телефоне в детской</td>
+      <td>Приватная память Приложения</td>
+    </tr>
+    <tr>
+      <td>Технический журнал работы</td>
+      <td>Диагностика на самом устройстве, если что-то не работает</td>
+      <td>Локально; автоматически никуда не отправляется</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="s5">5. Звук с микрофона</h2>
+<p>
+  5.1. Микрофон включается только тогда, когда идёт передача звука. На устройстве
+  ребёнка это канал «няня» — звук из детской передаётся родителю. На устройстве
+  родителя микрофон работает, пока вы удерживаете кнопку «Говорить»: в этот момент
+  микрофон ребёнка приглушается, чтобы не было эха (режим рации).
+</p>
+<p>
+  5.2. Аудио передаётся в реальном времени второму устройству вашей пары и нигде
+  не сохраняется: Приложение не пишет разговоры в файлы, не ведёт архив и не
+  отправляет звук на серверы.
+</p>
+<p>
+  5.3. Когда микрофон активен, Android показывает индикатор в строке состояния.
+  Отозвать разрешение можно в настройках Android в любой момент — тогда передача
+  звука прекратится.
+</p>
+
+<h2 id="s6">6. Камера и QR-код</h2>
+<p>
+  6.1. Камера нужна только для одного действия — считать QR-код с экрана второго
+  телефона при сопряжении. Это самый быстрый способ связать устройства; вместо него
+  всегда можно ввести код вручную.
+</p>
+<p>
+  6.2. Кадры обрабатываются на устройстве и не сохраняются. Приложение не создаёт
+  фотографии, не пишет видео и не запрашивает доступ к галерее. Без разрешения на
+  камеру Приложение полностью работоспособно — остаётся ручной ввод кода.
+</p>
+
+<h2 id="s7">7. Разрешения и зачем они нужны</h2>
+<p>
+  Приложение запрашивает разрешения по мере необходимости и только те, без которых
+  не обходится выбранная функция.
+</p>
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr>
+      <th>Разрешение</th>
+      <th>Зачем</th>
+      <th>Что будет при отказе</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Микрофон</td>
+      <td>Передача голоса между двумя телефонами</td>
+      <td>Связи не будет: это основная функция</td>
+    </tr>
+    <tr>
+      <td>Камера</td>
+      <td>Считывание QR-кода при сопряжении</td>
+      <td>Код придётся вводить вручную</td>
+    </tr>
+    <tr>
+      <td>Уведомления</td>
+      <td>Показывать состояние связи, когда Приложение свёрнуто</td>
+      <td>Состояние будет видно только при открытом Приложении</td>
+    </tr>
+    <tr>
+      <td>Устройства рядом: Wi-Fi и Bluetooth</td>
+      <td>Найти второй телефон и подключиться к нему напрямую</td>
+      <td>Останутся только способы связи через локальную сеть</td>
+    </tr>
+    <tr>
+      <td>Местоположение — только на Android 8–12</td>
+      <td>Система требует это разрешение для поиска устройств по Wi-Fi Direct.
+        Приложение не считывает координаты и не передаёт их</td>
+      <td>На старых версиях Android не будет Wi-Fi Direct; останутся Bluetooth и локальная сеть</td>
+    </tr>
+    <tr>
+      <td>Работа в фоне, автозапуск, уведомление о работе</td>
+      <td>Связь не рвётся, когда экран выключен или Приложение свёрнуто</td>
+      <td>Связь будет прерываться при блокировке экрана</td>
+    </tr>
+    <tr>
+      <td>Отключение экономии батареи</td>
+      <td>Предлагается по желанию: помогает системе не «убивать» связь</td>
+      <td>Возможны обрывы на телефонах с агрессивной экономией</td>
+    </tr>
+    <tr>
+      <td>Доступ в интернет</td>
+      <td>Сетевые соединения вообще. Сама радионяня работает в локальной сети без
+        интернета; запросы в интернет делает только рекламный модуль (раздел
+        <a href="#s8">8</a>)</td>
+      <td>Не влияет на радионяню; на устройстве ребёнка рекламы нет</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+<p>
+  Любое разрешение можно отозвать в настройках Android. Приложение продолжит
+  работать в той части, которая не зависит от отозванного разрешения.
+</p>
+
+<h2 id="s8">8. Реклама</h2>
+<p>
+  8.1. Приложение бесплатное, и на устройстве с ролью «Родитель» при входе может
+  показываться полноэкранная реклама (формат «реклама при открытии»). На устройстве
+  ребёнка рекламного модуля нет: он там не запускается и в интернет не обращается.
+</p>
+<p>8.2. Рекламу предоставляет Яндекс (Yandex Mobile Ads SDK). Для подбора и показа
+  объявления, а также для отчётности рекламной сети, модуль может передавать
+  в Яндекс:</p>
+<ul>
+  <li>рекламный идентификатор устройства (Google Advertising ID);</li>
+  <li>технические сведения об устройстве и приложении: модель, версия Android, язык,
+    разрешение экрана, версия рекламного модуля и Приложения;</li>
+  <li>IP-адрес, с которого запрашивается объявление;</li>
+  <li>события показа и взаимодействия с объявлением.</li>
+</ul>
+<p>
+  8.3. Что мы сознательно отключили в рекламном модуле: передачу географического
+  местоположения (переключатель location tracking выключен). Приложение не передаёт
+  рекламной сети звук из микрофона, ваши файлы, код сопряжения, адреса и имена ваших
+  устройств.
+</p>
+<p>
+  8.4. <strong>Как ограничить персонализацию.</strong> Сбросить или удалить рекламный
+  идентификатор и отключить персонализированную рекламу можно в настройках Android:
+  «Настройки → Google → Реклама» (название пункта зависит от прошивки). После удаления
+  идентификатора реклама перестаёт быть персонализированной.
+</p>
+<p>
+  8.5. Яндекс обрабатывает полученные данные как самостоятельный оператор. Его
+  документы: <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener">политика
+  конфиденциальности Яндекса</a>. Приложение не получает от рекламного модуля
+  персональных данных и никак их не хранит.
+</p>
+<p>
+  8.6. Показы ограничены намеренно: не чаще одного раза в сутки, не в первые три дня
+  после установки, не ночью (с 23:00 до 07:00), и только на устройстве родителя при
+  уже созданной паре. Платного варианта без рекламы в версии 1.0 нет.
+</p>
+
+<h2 id="s9">9. Кому передаются данные</h2>
+<ul>
+  <li><strong>Разработчику — ничего.</strong> У нас нет серверов, куда поступали бы
+    данные из Приложения.</li>
+  <li><strong>Второму телефону вашей пары</strong> — звук и служебные команды связи;
+    при сопряжении — код, модель и Bluetooth-имя устройства.</li>
+  <li><strong>Яндексу</strong> — только то, что перечислено в разделе
+    <a href="#s8">8</a>, и только на устройстве родителя.</li>
+  <li><strong>Никому больше.</strong> Мы не продаём и не сдаём данные в аренду,
+    не передаём их рекламным брокерам и не используем для профилирования.</li>
+</ul>
+<p>
+  Передачи данных за пределы ваших устройств и Яндекса нет.
+</p>
+
+<h2 id="s10">10. Хранение и удаление</h2>
+<p>
+  10.1. Данные из раздела <a href="#s4">4</a> хранятся на телефоне, пока установлено
+  Приложение. Срок хранения нами не задаётся — вы управляете им сами.
+</p>
+<p>10.2. Удалить данные можно так:</p>
+<ul>
+  <li><strong>Удалить сопряжение</strong> — «Сменить роль» в настройках: пара, код
+    и адреса стираются;</li>
+  <li><strong>Очистить данные Приложения</strong> — «Настройки Android → Приложения →
+    Баюшки → Память → Очистить данные»: удаляется всё, включая настройки;</li>
+  <li><strong>Удалить добавленную колыбельную</strong> — в списке колыбельных;</li>
+  <li><strong>Удалить Приложение</strong> — вместе с ним удаляются все его данные;
+    это окончательное удаление.</li>
+</ul>
+<p>
+  10.3. Рекламный идентификатор удаляется средствами Android (раздел
+  <a href="#s8">8.4</a>).
+</p>
+<p>
+  10.4. Поскольку копий ваших данных у нас нет, «удаления на сервере» не требуется:
+  удаление на устройстве — окончательное.
+</p>
+
+<h2 id="s11">11. Безопасность</h2>
+<p>
+  11.1. Файлы Приложения лежат в приватном хранилище Android и недоступны другим
+  приложениям (без root-прав).
+</p>
+<p>
+  11.2. Доступ к паре защищён кодом сопряжения: посторонний телефон не подключится,
+  не зная кода. Код известен только двум вашим устройствам.
+</p>
+<p>
+  11.3. <strong>О шифровании канала.</strong> В версии 1.0 звук передаётся между
+  вашими телефонами по локальной сети, Wi-Fi Direct или Bluetooth без дополнительного
+  шифрования на уровне Приложения. Соединение устанавливается напрямую между вашими
+  устройствами и защищено кодом сопряжения, но трафик в локальной сети теоретически
+  может быть перехвачен. Поэтому мы не рекомендуем пользоваться Приложением в открытых
+  общественных Wi-Fi-сетях — лучше в своей домашней сети, по Wi-Fi Direct или
+  Bluetooth. Шифрование канала — в планах развития.
+</p>
+<p>
+  11.4. <strong>Сторонние компоненты.</strong> Единственный сторонний компонент —
+  рекламный модуль Яндекса (раздел <a href="#s8">8</a>), включая его собственные
+  средства учёта показов рекламы. Других SDK — аналитики, сбора сбоев, социальных
+  сетей — в Приложении нет. Мы не собираем статистику использования Приложения.
+</p>
+
+<h2 id="s12">12. Дети</h2>
+<p>
+  12.1. Приложение предназначено для взрослых: его устанавливает и настраивает
+  родитель. Оно не адресовано детям, не содержит детского контента и не собирает
+  данные о детях.
+</p>
+<p>
+  12.2. Устройство ребёнка — это телефон, который остаётся в детской. На нём нет
+  рекламы, не передаются рекламные идентификаторы и не ведётся никакой аналитики.
+</p>
+<p>
+  12.3. Мы не собираем сведения о возрасте, не создаём детских профилей и не
+  используем данные о детях ни для каких целей.
+</p>
+<p>
+  12.4. Если вам кажется, что Приложение обработало данные ребёнка без вашего ведома,
+  напишите на <a href="mailto:avk076@gmail.com">avk076@gmail.com</a> — мы разберёмся
+  и удалим всё, что возможно; как правило, этого не требуется, потому что данные не
+  покидают ваши телефоны.
+</p>
+
+<h2 id="s13">13. Ваши права</h2>
+<p>
+  13.1. Так как мы не обрабатываем ваши персональные данные на своих серверах, права
+  на доступ, исправление и удаление реализуются прямо на устройстве (раздел
+  <a href="#s10">10</a>).
+</p>
+<p>
+  13.2. Вы вправе в любой момент отозвать любое разрешение в настройках Android и
+  отказаться от использования Приложения, удалив его.
+</p>
+<p>
+  13.3. По вопросам рекламы и рекламного идентификатора можно обратиться к Яндексу
+  или воспользоваться настройками Android (раздел <a href="#s8">8.4</a>).
+</p>
+<p>
+  13.4. Любой вопрос о данных можно задать Разработчику: <a href="mailto:avk076@gmail.com">avk076@gmail.com</a>.
+  Отвечаем в течение 10 рабочих дней.
+</p>
+
+<h2 id="s14">14. Изменения политики</h2>
+<p>
+  14.1. Политика может обновляться, если меняются функции Приложения или требования
+  магазинов. Актуальная версия всегда доступна по этому адресу; дата и номер версии
+  указаны в начале страницы.
+</p>
+<p>
+  14.2. О существенных изменениях мы сообщим в описании обновления Приложения в
+  магазине. Продолжая пользоваться Приложением после обновления Политики, вы
+  принимаете новую редакцию.
+</p>
+
+<h2 id="s15">15. Контакты</h2>
+<p>
+  Разработчик: Александр Костенко<br>
+  E-mail: <a href="mailto:avk076@gmail.com">avk076@gmail.com</a><br>
+  Приложение: «Баюшки: радионяня», <code>ru.saxan.babycom.app</code>
+</p>
+
+<hr class="sep">
+
+<section id="en" lang="en">
+<h1 style="font-size:28px">Privacy Policy</h1>
+<p class="meta">
+  Version 1.0 · effective 29 November 2026 · app <code>ru.saxan.babycom.app</code> for Android
+</p>
+
+<h2>1. About this policy</h2>
+<p>
+  1.1. This policy explains what data the “Bayushki: Baby Monitor” application
+  (the “App”) processes, why, where it is stored and to whom it is disclosed.
+</p>
+<p>
+  1.2. The App turns two Android phones into a baby monitor. One device stays with the
+  child (the “child” device), the other stays with the adult (the “parent” device).
+  Both run the same App; the role is chosen on first launch and can be changed in
+  settings.
+</p>
+<p>
+  1.3. The developer is Aleksandr Kostenko (the “Developer”, “we”). Contact for any
+  questions, including data questions:
+  <a href="mailto:avk076@gmail.com">avk076@gmail.com</a>.
+</p>
+<p>
+  1.4. This policy is written to meet Google Play’s User Data policy and Data safety
+  requirements, and the Russian Federal Law No. 152-FZ “On Personal Data”.
+</p>
+
+<h2>2. In short</h2>
+<ul>
+  <li><strong>No account.</strong> We never ask for your name, phone number or e-mail,
+    and we do not create a profile.</li>
+  <li><strong>We run no servers.</strong> The App sends us no audio, no settings and no
+    usage data.</li>
+  <li><strong>Audio travels directly between your two phones</strong> over the local
+    network, Wi-Fi Direct or Bluetooth. It is not recorded or stored.</li>
+  <li><strong>The camera</strong> is used only to scan a QR code while pairing.</li>
+  <li><strong>The only internet requests</strong> come from the ad module on the parent
+    device (section 8). The child device has no ads at all.</li>
+</ul>
+
+<h2>3. Data we do not collect</h2>
+<p>We do not request or collect:</p>
+<ul>
+  <li>name, phone number, e-mail address or postal address;</li>
+  <li>contacts, SMS, call logs or calendar;</li>
+  <li>photos or videos from the gallery, device files (except the single file you pick
+    as a lullaby);</li>
+  <li>geographic location (coordinates, movement history);</li>
+  <li>the list of installed apps, browser history or clipboard contents;</li>
+  <li>IMEI, device serial number or your phone’s MAC address;</li>
+  <li>the content of conversations or recorded audio.</li>
+</ul>
+<p>
+  We do not sell data, rent it out, or share it with advertising or data brokers.
+</p>
+
+<h2>4. Data processed on your device</h2>
+<p>
+  Everything the baby monitor needs is stored only in the App’s private storage on your
+  phones. This data never reaches the Developer — we have no access to it.
+</p>
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr>
+      <th>Data</th>
+      <th>Why</th>
+      <th>Where it goes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Pairing code (key)</td>
+      <td>Verifying that the connecting device is yours</td>
+      <td>App private storage</td>
+    </tr>
+    <tr>
+      <td>Random device ID generated by the App</td>
+      <td>Distinguishing your phone from your partner’s phone</td>
+      <td>App private storage</td>
+    </tr>
+    <tr>
+      <td>Phone model and Bluetooth name</td>
+      <td>Showing the partner which device is connecting; helping to pick it from a list</td>
+      <td>App private storage; sent to the paired phone</td>
+    </tr>
+    <tr>
+      <td>Partner network address: IP and port, or Bluetooth address</td>
+      <td>Reconnecting automatically without re-entering the code</td>
+      <td>App private storage</td>
+    </tr>
+    <tr>
+      <td>Settings: role, theme, volume, connection behaviour</td>
+      <td>Making the App look and work the way you configured it</td>
+      <td>App private storage</td>
+    </tr>
+    <tr>
+      <td>Lullaby library, including files you add</td>
+      <td>Playing melodies on the child’s phone</td>
+      <td>App private storage</td>
+    </tr>
+    <tr>
+      <td>Technical log</td>
+      <td>On-device diagnostics when something goes wrong</td>
+      <td>Locally; never sent automatically</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<h2>5. Microphone audio</h2>
+<p>
+  5.1. The microphone is active only while audio is being transmitted. On the child
+  device this is the “nanny” channel — sound from the nursery goes to the parent. On
+  the parent device the microphone works while you hold the “Talk” button; the child’s
+  microphone is muted during that time to avoid echo (walkie-talkie mode).
+</p>
+<p>
+  5.2. Audio is streamed in real time to the other device of your pair and is not stored
+  anywhere: the App records no conversations, keeps no archive and sends no audio to any
+  server.
+</p>
+<p>
+  5.3. While the microphone is active, Android shows its indicator in the status bar.
+  You can revoke the permission in Android settings at any time; audio transmission will
+  stop.
+</p>
+
+<h2>6. Camera and QR code</h2>
+<p>
+  6.1. The camera serves exactly one purpose: scanning the QR code shown on the second
+  phone while pairing. It is the fastest way to link the devices; the code can always be
+  entered manually instead.
+</p>
+<p>
+  6.2. Camera frames are processed on the device and are not saved. The App does not
+  take photos, record video or request gallery access. Without camera permission the App
+  remains fully usable — you simply type the code.
+</p>
+
+<h2>7. Permissions and why they are needed</h2>
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr>
+      <th>Permission</th>
+      <th>Why</th>
+      <th>If you decline</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Microphone</td>
+      <td>Transmitting voice between the two phones</td>
+      <td>No connection: this is the core feature</td>
+    </tr>
+    <tr>
+      <td>Camera</td>
+      <td>Scanning the QR code while pairing</td>
+      <td>The code must be typed manually</td>
+    </tr>
+    <tr>
+      <td>Notifications</td>
+      <td>Showing connection status while the App is in the background</td>
+      <td>Status is visible only with the App open</td>
+    </tr>
+    <tr>
+      <td>Nearby devices: Wi-Fi and Bluetooth</td>
+      <td>Finding the second phone and connecting to it directly</td>
+      <td>Only local-network connection remains</td>
+    </tr>
+    <tr>
+      <td>Location — Android 8–12 only</td>
+      <td>Android requires it to discover devices over Wi-Fi Direct. The App never reads
+        or transmits coordinates</td>
+      <td>No Wi-Fi Direct on older Android versions; Bluetooth and local network remain</td>
+    </tr>
+    <tr>
+      <td>Background work, autostart, foreground service</td>
+      <td>Keeping the connection alive when the screen is off or the App is minimised</td>
+      <td>The connection drops when the screen locks</td>
+    </tr>
+    <tr>
+      <td>Ignoring battery optimisations</td>
+      <td>Offered optionally; helps the system not to kill the connection</td>
+      <td>Possible drops on phones with aggressive battery savers</td>
+    </tr>
+    <tr>
+      <td>Internet access</td>
+      <td>Network sockets in general. The baby monitor itself works on the local network
+        without internet; internet requests are made only by the ad module (section 8)</td>
+      <td>No effect on the baby monitor; the child device has no ads</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+<p>
+  Any permission can be revoked in Android settings. The App keeps working in the part
+  that does not depend on the revoked permission.
+</p>
+
+<h2>8. Advertising</h2>
+<p>
+  8.1. The App is free, and on the “Parent” device a full-screen ad (app-open format) may
+  be shown on launch. The child device has no ad module: it does not start there and
+  makes no internet requests.
+</p>
+<p>8.2. Ads are provided by Yandex (Yandex Mobile Ads SDK). To select and serve an ad,
+  and for ad-network reporting, the module may transmit to Yandex:</p>
+<ul>
+  <li>the device advertising identifier (Google Advertising ID);</li>
+  <li>technical details about the device and the app: model, Android version, language,
+    screen resolution, ad module and app versions;</li>
+  <li>the IP address from which the ad is requested;</li>
+  <li>impression and interaction events.</li>
+</ul>
+<p>
+  8.3. We deliberately disabled location tracking in the ad module. The App does not send
+  the ad network any microphone audio, your files, the pairing code, or the addresses and
+  names of your devices.
+</p>
+<p>
+  8.4. <strong>Limiting personalisation.</strong> You can reset or delete the advertising
+  ID and turn off personalised ads in Android settings: “Settings → Google → Ads” (the
+  wording depends on the device vendor). Once the identifier is deleted, ads stop being
+  personalised.
+</p>
+<p>
+  8.5. Yandex processes the received data as an independent controller. See
+  <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener">Yandex’s
+  privacy policy</a>. The App receives no personal data from the ad module and stores
+  none.
+</p>
+<p>
+  8.6. Impressions are deliberately limited: no more than once per day, not during the
+  first three days after installation, not at night (23:00–07:00), and only on the parent
+  device once a pair exists. Version 1.0 has no paid ad-free option.
+</p>
+
+<h2>9. Who receives data</h2>
+<ul>
+  <li><strong>The Developer receives nothing.</strong> We have no servers that data from
+    the App could reach.</li>
+  <li><strong>The second phone of your pair</strong> receives audio and connection
+    service messages; during pairing, the code, model and Bluetooth name.</li>
+  <li><strong>Yandex</strong> receives only what is listed in section 8, and only on the
+    parent device.</li>
+  <li><strong>Nobody else.</strong> We do not sell or rent data, share it with ad or data
+    brokers, or use it for profiling.</li>
+</ul>
+
+<h2>10. Retention and deletion</h2>
+<p>
+  10.1. The data in section 4 stays on the phone while the App is installed. Retention is
+  controlled by you, not by us.
+</p>
+<p>10.2. You can delete it by:</p>
+<ul>
+  <li><strong>removing the pair</strong> — “Change role” in settings erases the pair, the
+    code and the addresses;</li>
+  <li><strong>clearing App data</strong> — “Android Settings → Apps → Bayushki → Storage
+    → Clear data” deletes everything, including settings;</li>
+  <li><strong>deleting an added lullaby</strong> — in the lullaby list;</li>
+  <li><strong>uninstalling the App</strong> — this removes all of its data permanently.</li>
+</ul>
+<p>
+  10.3. The advertising ID is removed through Android (section 8.4).
+</p>
+<p>
+  10.4. Because we hold no copies of your data, there is nothing to delete “on a server”:
+  deletion on the device is final.
+</p>
+
+<h2>11. Security</h2>
+<p>
+  11.1. The App’s files live in Android private storage and are inaccessible to other
+  apps (without root).
+</p>
+<p>
+  11.2. Access to the pair is protected by the pairing code: an uninvited phone cannot
+  connect without it, and only your two devices know it.
+</p>
+<p>
+  11.3. <strong>About channel encryption.</strong> In version 1.0 audio is transmitted
+  between your phones over the local network, Wi-Fi Direct or Bluetooth without
+  additional application-level encryption. The connection is established directly between
+  your devices and protected by the pairing code, but traffic on a local network could
+  theoretically be intercepted. We therefore do not recommend using the App on open
+  public Wi-Fi — prefer your home network, Wi-Fi Direct or Bluetooth. Channel encryption
+  is on the roadmap.
+</p>
+<p>
+  11.4. <strong>Third-party components.</strong> The only third-party component is the
+  Yandex ad module (section 8), including its own ad-reporting facilities. There are no
+  other SDKs — no analytics, no crash reporting, no social networks. We do not collect
+  usage statistics about the App.
+</p>
+
+<h2>12. Children</h2>
+<p>
+  12.1. The App is intended for adults: a parent installs and configures it. It is not
+  directed at children, contains no children’s content and collects no data about
+  children.
+</p>
+<p>
+  12.2. The child device is the phone that stays in the nursery. It shows no ads,
+  transmits no advertising identifiers and runs no analytics.
+</p>
+<p>
+  12.3. We collect no age information, create no children’s profiles and use no data
+  about children for any purpose.
+</p>
+<p>
+  12.4. If you believe the App has processed a child’s data without your knowledge,
+  e-mail <a href="mailto:avk076@gmail.com">avk076@gmail.com</a> — we will investigate and
+  delete whatever is possible; in practice this should not be needed, because the data
+  never leaves your phones.
+</p>
+
+<h2>13. Your rights</h2>
+<p>
+  13.1. Since we do not process your personal data on our servers, the rights of access,
+  correction and deletion are exercised directly on the device (section 10).
+</p>
+<p>
+  13.2. You may revoke any permission in Android settings at any time and stop using the
+  App by uninstalling it.
+</p>
+<p>
+  13.3. For advertising and advertising-ID questions, contact Yandex or use Android
+  settings (section 8.4).
+</p>
+<p>
+  13.4. Any data question can be sent to the Developer at
+  <a href="mailto:avk076@gmail.com">avk076@gmail.com</a>. We answer within 10 business
+  days.
+</p>
+
+<h2>14. Changes to this policy</h2>
+<p>
+  14.1. This policy may be updated when the App’s features or store requirements change.
+  The current version is always available at this address; the date and version number
+  appear at the top of the page.
+</p>
+<p>
+  14.2. Material changes will be noted in the App’s release notes in the store. By
+  continuing to use the App after an update of this policy, you accept the new version.
+</p>
+
+<h2>15. Contact</h2>
+<p>
+  Developer: Aleksandr Kostenko<br>
+  E-mail: <a href="mailto:avk076@gmail.com">avk076@gmail.com</a><br>
+  App: “Bayushki: Baby Monitor”, <code>ru.saxan.babycom.app</code>
+</p>
+</section>
+
+</main>
+
+<footer>
+  «Баюшки: радионяня» · Политика конфиденциальности, версия 1.0 от 29.11.2026 ·
+  <a href="mailto:avk076@gmail.com">avk076@gmail.com</a><br>
+  Версия для печати: этот же адрес. Английская версия — раздел
+  <a href="#en">Privacy Policy</a>.
+</footer>
+
+</body>
+</html>
